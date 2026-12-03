@@ -1,0 +1,24 @@
+# Secrets — NEVER commit
+hidden/
+**/.env
+*.pem
+*keypair*.json
+
+# Foundry build outputs
+wickguard/cache/
+wickguard/out/
+
+# Runtime state (generated, chain-derived)
+agent/decisions.jsonl
+agent/state.json
+driver/runs/
+dashboard/state.json
+dashboard/index.html
+
+# Manim render cache + video output (source is in video/, final mp4 is
+# distributed via YouTube, not stored in git)
+media/
+video/*.mp4
+
+# Misc
+.DS_Store

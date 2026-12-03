@@ -1,0 +1,6 @@
+[submodule "wickguard/lib/reactive-lib-omni"]
+	path = wickguard/lib/reactive-lib-omni
+	url = https://github.com/Reactive-Network/reactive-lib-omni
+[submodule "wickguard/lib/reactive-test-lib"]
+	path = wickguard/lib/reactive-test-lib
+	url = https://github.com/Reactive-Network/reactive-test-lib
